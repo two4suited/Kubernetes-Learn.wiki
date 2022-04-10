@@ -1,3 +1,4 @@
 Welcome to the Kubernetes-Learn wiki!
 
-1. [Create .Net Project](CreateProject)
+1. [Prerequisites](Prereqs)
+2. [Setup](Setup)
