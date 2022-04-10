@@ -37,4 +37,15 @@ dotnet add KubeLearn.Web reference KubeLearn.Shared
 ```
 # Docker Desktop
 
+[Install Docker Desktop](https://www.docker.com/products/docker-desktop/)
+
+# Add Docker File for API and Web
+```
+touch Dockerfile.Web
+touch Dockerfile.Api
+```
+[Web Dockerfile](https://github.com/two4suited/Kubernetes-Learn/blob/main/src/Dockerfile.Web)
+
+[API Dockerfile](https://github.com/two4suited/Kubernetes-Learn/blob/main/src/Dockerfile.API)
+
 # Kubernetes Dashboard
