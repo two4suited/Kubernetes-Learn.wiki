@@ -48,4 +48,7 @@ touch Dockerfile.Api
 
 [API Dockerfile](https://github.com/two4suited/Kubernetes-Learn/blob/main/src/Dockerfile.API)
 
+# Debugging in VS Code Native and Docker
+Make changes to [launch.json](https://github.com/two4suited/Kubernetes-Learn/blob/main/.vscode/launch.json) and [tasks.json](https://github.com/two4suited/Kubernetes-Learn/blob/main/.vscode/tasks.json) files so you can debug with and without docker
+
 # Kubernetes Dashboard
