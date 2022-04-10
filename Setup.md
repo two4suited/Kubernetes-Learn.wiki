@@ -214,3 +214,8 @@ k8s_yaml(['../kubernetes/api/deploy.yaml', '../kubernetes/api/service.yaml'])
 k8s_yaml(['../kubernetes/web/deploy.yaml', '../kubernetes/web/service.yaml'])
 ```
 # Kubernetes Dashboard
+
+There are quite a few dashboards.  I have found this the easiest to config and use.  
+
+[Octant](https://github.com/vmware-tanzu/octant?ref=thechiefio)
+
